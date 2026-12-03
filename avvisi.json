@@ -1,6 +1,18 @@
 {
   "annunci": [
     {
+      "id": "invio-in-tempo-2026-12",
+      "canale": "play",
+      "stile": "urgente",
+      "colore": "rosso",
+      "dal": "2026-12-03",
+      "al": "2026-12-12",
+      "titolo": "Importante: invia il rapportino in tempo",
+      "testo": "Da ora Ludovica toglie una trasferta per ogni giorno di ritardo nell'invio del rapportino. Invialo puntuale: la settimana va inviata al più tardi entro lunedì alle 8:00.",
+      "azione": "invia",
+      "bottone": "Genera e invia"
+    },
+    {
       "id": "playstore-2026-11",
       "canale": "github",
       "titolo": "MieOre passa al Play Store",
@@ -9,18 +21,6 @@
       "url": "https://wa.me/17542806256?text=Ciao,%20questa%20%C3%A8%20la%20mia%20Gmail%20del%20Play%20Store%20per%20MieOre%3A%20",
       "stile": "urgente",
       "scadenza": "2026-11-26"
-    },
-    {
-      "id": "play-update-2026-11",
-      "canale": "play",
-      "dal": "2026-11-26",
-      "al": "2026-11-28",
-      "titolo": "Aggiornamento fermo?",
-      "testo": "Se all'apertura la schermata di aggiornamento resta ferma, chiudila con Indietro e tocca qui sotto: nel Play Store premi Aggiorna, poi riapri MieOre. I tuoi dati restano dove sono.",
-      "bottone": "Aggiorna dal Play Store",
-      "url": "https://play.google.com/store/apps/details?id=com.fmcuba.mieore",
-      "una_volta": true,
-      "max_versione": "1.3.1"
     }
   ],
   "fine_github": "2026-11-26",
