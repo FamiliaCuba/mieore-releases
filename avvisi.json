@@ -1,18 +1,6 @@
 {
   "annunci": [
     {
-      "id": "invio-in-tempo-2026-12",
-      "canale": "play",
-      "stile": "urgente",
-      "colore": "rosso",
-      "dal": "2026-12-03",
-      "al": "2026-12-12",
-      "titolo": "Importante: invia il rapportino in tempo",
-      "testo": "Da ora Ludovica toglie una trasferta per ogni giorno di ritardo nell'invio del rapportino. Invialo puntuale: la settimana va inviata al più tardi entro lunedì alle 8:00.",
-      "azione": "invia",
-      "bottone": "Genera e invia"
-    },
-    {
       "id": "playstore-2026-11",
       "canale": "github",
       "titolo": "MieOre passa al Play Store",
